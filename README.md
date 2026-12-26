@@ -1,6 +1,8 @@
 # thai-olympiad-computer-roadmap
 เนื้อหาโอลิมปิกคอมพิวเตอร์ สอวน. ถึง สสวท. / Complete Thai Computer Olympiad notes, from POSN camps to IPST camps
 
+## ค่าย 1
+
 - Prefix/Suffix Array
 - Frequency Table
 - Binary Search on Answer
@@ -12,7 +14,7 @@
     - Precomputation
     - Seperating Variables
 
----
+## ค่าย 2
 
 - Traversals and Shortest Path Extensions
 - [DP](https://github.com/opalInwza007x/Dynamic_Programming-101/blob/main/README.md)
@@ -41,7 +43,7 @@
 - Hashing (optional)
 - Topological Sort (optional)
 
----
+## TOI
 
 - DP Optimization
 - SCC, bridges, articulation points
