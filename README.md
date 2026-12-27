@@ -37,7 +37,7 @@
     - Exchange Arguments
     - Offline Processing
     - Monotone stack/deque
-    - Treat any problem as a graph problem
+    - [Graph Modeling](/C2/graph-modeling/README.md)
     - Greedy with regret
     - Two sets
 - Hashing (optional)
