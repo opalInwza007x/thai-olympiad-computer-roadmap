@@ -225,8 +225,9 @@ int main() {
 | ชื่อโจทย์ | เว็บ | ความยาก | แนะนำ | Hint |
 | :---: | :---: | :---: | :---: | :---: |
 | [GCD Sort of an Array](https://leetcode.com/problems/gcd-sort-of-an-array) | LeetCode | 2 | ⭐ |  |
-| [Chemical table](https://codeforces.com/problemset/problem/1012/B) | Codeforces | 3 |  |  |
 | [เพนกิ้นเห็นหมี](https://otog.in.th/api/problem/1061) | OTOG | 3 | ⭐ |  |
-| [The Door Problem](https://codeforces.com/contest/776/problem/D) | Codeforces | 3 |  |  |
-| [Kuglarz](https://www.luogu.com.cn/problem/P5994) | Luogu | 3 |  |  |
-| [Restore Array](https://oj.uz/problem/view/RMI19_restore) | oj.uz | 4 |  |  |
+| [Chemical table](https://codeforces.com/contest/1012/problem/B) | Codeforces | 4 |  |  |
+| [The Door Problem](https://codeforces.com/contest/776/problem/D) | Codeforces | 4 |  |  |
+| [Kuglarz](https://www.luogu.com.cn/problem/P5994) | Luogu | 4 |  |  |
+| [Restore Array](https://oj.uz/problem/view/RMI19_restore) | oj.uz | 5 |  |  |
+| [Bricks](https://codeforces.com/contest/1404/problem/E) | Codeforces | 6 |  |  |
